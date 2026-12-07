@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#151F27">
+<meta name="theme-color" content="#06294A">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzQgMzQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMTciIGN5PSIxNyIgcj0iMTUiIGZpbGw9IiNFOEExM0EiLz48Y2lyY2xlIGN4PSIxNyIgY3k9IjE3IiByPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTUxRjI3IiBzdHJva2Utd2lkdGg9IjEuMiIgb3BhY2l0eT0iLjM1Ii8+PGNpcmNsZSBjeD0iMTciIGN5PSIxNyIgcj0iNy41IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTFGMjciIHN0cm9rZS13aWR0aD0iMS4yIiBvcGFjaXR5PSIuMzUiLz48Y2lyY2xlIGN4PSIxNyIgY3k9IjE3IiByPSI1IiBmaWxsPSIjMTUxRjI3Ii8+PC9zdmc+" type="image/svg+xml">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii02IC0xMCAxMzIgMTIwIj48cmVjdCB4PSItNiIgeT0iLTEwIiB3aWR0aD0iMTMyIiBoZWlnaHQ9IjEyMCIgcng9IjIyIiBmaWxsPSIjZmZmIi8+PGcgZmlsbD0iIzAxNTU5RCI+PHBhdGggZD0ibTEwMS43OCw3OC4xNmMtNC43Miw1LjA4LTEwLjUyLDguNjgtMTYuNiwxMS44MS0xMi40LDYuMzgtMjUuNTgsOS40OC0zOS41NTAsOC43Mi0xMS4zOS0uNjItMjIuMDUwLTMuNjktMzEuMDcwLTEwLjk1QzEuNTcsNzcuMjYtMi45OCw2MS45OSwxLjkzLDQ1Ljc2YzMuODItMTIuNjEsMTEuNzgtMjIuMzMsMjIuMTYtMzAuMDZDMzguNjcsNC44NCw1NS4xNS0uNTYsNzMuMzguMDVjMTMuMTEuNDQsMjUuMDcsNC4yNSwzNC45OCwxMy4yNy42NS41OSwxLjIyLDEuMjcsMi4yOCwyLjM5LTEuOTcuMTMtMy4zMi4yNC00LjY4LjMtMTMuNjMuNTgtMjQuNDQwLDYuNzktMzIuNzgsMTcuMjEtOC4wNCwxMC4wNC0xMS45NywyMS43LTExLjI1LDM0LjYzLjE5LDMuNDEsMS4wNCw3LjAxLDIuNTIsMTAuMDYsMy4xOSw2LjU4LDkuNCw5LjEsMTcuMjksNy44Nyw2LjAyLS45NCwxMS40OS0zLjMyLDE2Ljc2LTYuMjQsMS4wMS0uNTYsMi4wOC0xLjAyLDMuMTItMS41MiwwLDAsLjE1LjE0LjE1LjE0WiIvPjxwYXRoIGQ9Im03NS43LDM5LjYxYzMuNzEtNS42NCw4LjE3LTEwLjU0LDE0LjEyLTEzLjg2LDYuOS0zLjg1LDEzLjA2LTQuODcsMjIuNTctMy45MzAuMzQtLjU0LjcyLTEuMTQsMS4zMy0yLjExLDIuNTEsMy4wNywzLjcyLDYuNTcsNC44OSwxMC4wOCw1LjU4LDE2Ljc1LTMuOTYsMzUuOTEtMTEuODEsNDIuNzUtLjExLS44LS4yMS0xLjUxLS4yNi0xLjg3LTQuOTUsMi41MS05Ljc5LDUuMjYtMTQuODcsNy40MS0yLjc3LDEuMTctNS45NiwxLjgxLTguOTcsMS44Ni03LjM1LjE0LTEyLjI5LTUuMDktMTMuMS0xMy4yOC0uOTUtOS43LDEuNC0xOC42Niw2LjEyLTI3LjA4bC0uMDIuMDJaIi8+PC9nPjwvc3ZnPg==" type="image/svg+xml">
 <style>
 /* =====================================================================
    Convena – „Tekercs” dizájn
-   Szín: sötét acél + poliimid (Kapton) borostyán. Betű: Big Shoulders Display
+   Szín: Convena-kék (#01559D) mélykék alapon, világoskék kiemeléssel. Betű: Big Shoulders Display
    (címek), Barlow Semi Condensed (navigáció, gombok, alcímek), Barlow (szöveg).
    Elrendezés: balra zárt, 1240 px-es keret; sötét hero és iparág-szekció,
    világos tartalmi szekciók; mobilon egy oszlop, ragadós ajánlatkérő sáv.
@@ -34,15 +33,17 @@
 
 /* ---------- tokenek ---------- */
 :root{
-  --steel:#151F27;     /* hero, fejléc, sötét szekciók */
-  --steel2:#1E2B35;    /* sötét panelek */
-  --steel3:#2C3D49;    /* sötét vonalak */
-  --mist:#E5EBEE;      /* szöveg sötét alapon */
-  --mist2:#A9B8C2;     /* másodlagos szöveg sötét alapon */
-  --kapton:#E8A13A;    /* poliimid szalag – az egyetlen hangsúlyszín */
-  --kapton-d:#B9771C;
-  --bg:#F1F4F5;--sheet:#FFFFFF;--panel:#E3E9EC;--ink:#151F27;--muted:#4D5D68;
-  --line:#D2DADF;--line-strong:#9EADB7;--focus:#E8A13A;
+  /* Convena arculat: logókék #01559D (convena.hu --e-global-color-primary), világoskék #1C93E3 */
+  --steel:#06294A;     /* mélykék: hero, fejléc, sötét szekciók */
+  --steel2:#0B3561;    /* sötétkék panelek */
+  --steel3:#1D4C7C;    /* vonalak sötét alapon */
+  --mist:#E8F0F8;      /* szöveg sötét alapon */
+  --mist2:#A9C2DB;     /* másodlagos szöveg sötét alapon */
+  --kapton:#3BA6F0;    /* világoskék kiemelés (gombok, számok sötét alapon) */
+  --kapton-d:#01559D;  /* Convena-kék: kiemelés világos alapon */
+  --brand:#01559D;
+  --bg:#F0F4F8;--sheet:#FFFFFF;--panel:#E1EAF3;--ink:#0D2236;--muted:#47596B;
+  --line:#D0DCE7;--line-strong:#97ADC2;--focus:#3BA6F0;
   --f-display:"Big Shoulders Display","Arial Narrow","Roboto Condensed",Impact,sans-serif;
   --f-cond:"Barlow Semi Condensed","Arial Narrow","Roboto Condensed",system-ui,sans-serif;
   --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -81,17 +82,18 @@ p{margin:0 0 1em;max-width:68ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;font:700 1.05rem/1 var(--f-cond);letter-spacing:.01em;padding:14px 24px;border-radius:3px;border:2px solid var(--kapton);background:var(--kapton);color:var(--steel);text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
 .btn-ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn[disabled]{opacity:.6;cursor:wait}
-@media (hover:hover){.btn:hover{background:#F2B455;border-color:#F2B455}.btn-ghost:hover{background:rgba(255,255,255,.06);border-color:var(--kapton);color:inherit}}
+@media (hover:hover){.btn:hover{background:#6BBDF5;border-color:#6BBDF5}.btn-ghost:hover{background:rgba(255,255,255,.06);border-color:var(--kapton);color:inherit}}
 
 /* ---------- fejléc ---------- */
 /* az elmosás egy álelemen van: a fejlécen magán a backdrop-filter a fixed mobilmenüt a fejléchez kötné (Safari, Chrome) */
 .site-head{position:sticky;top:0;z-index:60;color:var(--mist);padding-top:env(safe-area-inset-top,0px)}
-.site-head::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(21,31,39,.94);-webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
+.site-head::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(6,41,74,.95);-webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
 .site-head::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:calc(var(--p,0) * 100%);background:var(--kapton)}
 .head-in{display:flex;align-items:center;gap:24px;min-height:var(--head-h);transition:min-height .2s}
 .is-scrolled .head-in{min-height:62px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:900 2rem/1 var(--f-display);letter-spacing:.005em}
-.logo svg{width:34px;height:34px;flex:none}
+.logo-svg{display:block;height:30px;width:auto;color:#fff}
+@media (max-width:400px){.logo-svg{height:26px}}
 .nav{display:flex;gap:2px;margin-left:auto;align-items:center}
 .nav-link{text-decoration:none;padding:12px 12px;border-radius:3px;font:600 1.08rem/1 var(--f-cond);letter-spacing:.015em;color:#C6D1D9}
 @media (hover:hover){.nav-link:hover{color:#fff;background:var(--steel2)}}
@@ -117,7 +119,7 @@ p{margin:0 0 1em;max-width:68ch}
 /* ---------- hero ---------- */
 .hero{position:relative;background:var(--steel);color:var(--mist);padding-top:clamp(36px,6vw,96px);overflow:hidden;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-  radial-gradient(60% 70% at 78% 40%,rgba(232,161,58,.16),transparent 70%),
+  radial-gradient(60% 70% at 78% 40%,rgba(59,166,240,.22),transparent 70%),
   repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 6px),
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E")}
 .hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -131,25 +133,14 @@ p{margin:0 0 1em;max-width:68ch}
 .hero .btn-ghost{color:#fff}
 @media (max-width:960px){.hero-in{grid-template-columns:minmax(0,1fr)}}
 
-.slitter{background:linear-gradient(180deg,var(--steel2),#192630);border:1px solid var(--steel3);padding:clamp(16px,2.4vw,26px);border-radius:4px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-.slitter-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px;font:600 .95rem/1.2 var(--f-cond);color:var(--mist2)}
+.roll-art{margin:0;background:linear-gradient(180deg,var(--steel2),#082E55);border:1px solid var(--steel3);padding:clamp(18px,2.6vw,30px);border-radius:4px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.roll-art figcaption{margin-top:14px;font:700 clamp(1.05rem,1rem + .4vw,1.3rem)/1.2 var(--f-cond);color:var(--mist2);text-align:center;letter-spacing:.02em}
 .log{width:100%;height:auto;display:block;overflow:visible}
-.log .slit{stroke:#151F27;stroke-width:1.6}
-.log .blade{fill:#C9D3DA}
-.log.is-intro .slit,.log.is-intro .blade{opacity:0;animation:slit .25s ease-out forwards;animation-delay:calc(var(--k) * 28ms + 300ms)}
-@keyframes slit{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
-.slit-ctrl label{display:block;font:700 1.08rem/1.3 var(--f-cond);color:#fff;margin:14px 0 10px}
-.slit-ctrl output{font:900 1.6rem/1 var(--f-display);color:var(--kapton)}
-.slit-n{margin:14px 0 0;font:600 1.1rem/1.2 var(--f-cond);color:var(--mist2);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.slit-n span{font:900 clamp(3rem,2rem + 3vw,4.4rem)/1 var(--f-display);color:#fff}
+.log .slit{stroke:#06294A;stroke-width:1.6;opacity:.85}
+.log .blade{fill:#D3E2F0}
+.log.is-intro .slit,.log.is-intro .blade{opacity:0;animation:slit .25s ease-out forwards;animation-delay:calc(var(--k) * 45ms + 300ms)}
+@keyframes slit{from{opacity:0;transform:translateY(-10px)}to{opacity:.85;transform:none}}
 
-/* csúszka – Chrome/Edge/Safari/Android és Firefox egységesen */
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;padding:0;border:0;margin:0;cursor:pointer;touch-action:pan-y}
-input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--kapton) var(--fill,10%),var(--steel3) var(--fill,10%))}
-input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--steel3)}
-input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--kapton)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:var(--kapton);border:4px solid var(--steel);box-shadow:0 0 0 2px var(--kapton)}
-input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--kapton);border:4px solid var(--steel);box-shadow:0 0 0 2px var(--kapton)}
 
 .hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(40px,6vw,88px);border-top:1px solid var(--steel3);margin-bottom:0}
 .hero-facts div{padding:24px 20px 30px 0}
@@ -162,7 +153,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .tape-track{display:flex;width:max-content;animation:tape 48s linear infinite}
 .tape:hover .tape-track{animation-play-state:paused}
 .tape ul{display:flex;list-style:none;margin:0;padding:12px 0;gap:0}
-.tape li{font:900 clamp(1.15rem,1rem + .6vw,1.6rem)/1 var(--f-display);white-space:nowrap;padding-inline:28px;border-right:2px dashed rgba(21,31,39,.35)}
+.tape li{font:900 clamp(1.15rem,1rem + .6vw,1.6rem)/1 var(--f-display);white-space:nowrap;padding-inline:28px;border-right:2px dashed rgba(6,41,74,.35)}
 @keyframes tape{to{transform:translateX(-50%)}}
 
 /* ---------- bemutatkozás ---------- */
@@ -177,7 +168,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .tech:last-child:nth-child(odd){grid-column:1/-1}
 @media (min-width:1180px){.tech-list{grid-template-columns:repeat(5,minmax(0,1fr))}.tech:last-child:nth-child(odd){grid-column:auto}}
 @media (max-width:620px){.tech-list{grid-template-columns:minmax(0,1fr)}}
-.tech{background:var(--sheet);padding:26px 24px;border-top:5px solid var(--kapton);display:flex;flex-direction:column}
+.tech{background:var(--sheet);padding:26px 24px;border-top:5px solid var(--brand);display:flex;flex-direction:column}
 .tech h3{font-size:1.45rem}
 .tech p{font-size:1rem}
 .tech-spec{margin-top:auto!important;margin-bottom:0;font:700 1.02rem/1.3 var(--f-cond);color:var(--muted)}
@@ -188,20 +179,6 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .compare th,.compare td{text-align:left;padding:16px;border-bottom:1px solid var(--line);vertical-align:top}
 .compare thead th{font:700 1.25rem/1.2 var(--f-cond)}
 .compare tbody th{font-weight:600}
-.calc{margin-top:clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);padding:clamp(22px,4vw,48px);background:var(--steel);color:var(--mist);border-radius:4px}
-.calc h3{font:900 clamp(1.8rem,1.4rem + 1.4vw,2.6rem)/1 var(--f-display);color:#fff}
-.calc .fine{grid-column:1/-1;margin:0}
-.calc-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end}
-.calc-form label{display:grid;gap:6px;font:600 .98rem/1.25 var(--f-cond)}
-.calc input{background:var(--steel2);border-color:var(--steel3);color:#fff}
-.calc-out{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
-.calc-n{font:900 clamp(3.4rem,2.4rem + 4vw,5.4rem)/1 var(--f-display);color:var(--kapton)}
-.calc-waste{flex-basis:100%;font-size:.95rem;color:var(--mist2)}
-.calc-bar{grid-column:1/-1;display:flex;height:38px;gap:1px;overflow:hidden;border-radius:2px}
-.calc-bar i{display:block;min-width:0;background:var(--kapton)}
-.calc-bar i.t{background:var(--steel3)}
-@media (max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:560px){.calc-form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.calc-form label:nth-child(3){grid-column:1/-1}}
 
 /* űrlapmezők – 16 px fölött, hogy iOS Safari ne nagyítson rá */
 input,select,textarea{font:inherit;font-size:max(16px,1rem);color:var(--ink);background:#fff;border:1px solid var(--line-strong);border-radius:3px;padding:12px;width:100%;min-height:48px}
@@ -227,30 +204,30 @@ input[type=file]{padding:10px}
 
 /* ---------- termékek ---------- */
 .benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:clamp(40px,6vw,72px)}
-.benefit{border-left:5px solid var(--kapton);padding-left:22px}
+.benefit{border-left:5px solid var(--brand);padding-left:22px}
 .benefit h3{font-size:1.45rem}
 @media (max-width:820px){.benefits{grid-template-columns:minmax(0,1fr)}}
 .gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,16vw,220px);gap:10px}
 .gallery li:first-child{grid-column:span 2;grid-row:span 2}
 .gallery li:nth-child(6){grid-column:span 2}
 @media (max-width:820px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,38vw,220px)}.gallery li:nth-child(6){grid-column:auto}}
-.g-item{display:block;position:relative;height:100%;overflow:hidden;text-decoration:none;background:linear-gradient(135deg,var(--panel),#cfd8dd);border-radius:3px}
+.g-item{display:block;position:relative;height:100%;overflow:hidden;text-decoration:none;background:linear-gradient(135deg,var(--panel),#c9d8e6);border-radius:3px}
 .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 @media (hover:hover){.g-item:hover img{transform:scale(1.04)}}
-.g-item span{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;font:600 .95rem/1.2 var(--f-cond);background:linear-gradient(transparent,rgba(21,31,39,.82));color:#fff}
+.g-item span{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;font:600 .95rem/1.2 var(--f-cond);background:linear-gradient(transparent,rgba(6,41,74,.85));color:#fff}
 .lightbox{border:0;padding:0;max-width:min(1100px,94vw);max-height:92vh;background:var(--steel);color:var(--mist);border-radius:4px}
-.lightbox::backdrop{background:rgba(10,16,20,.86)}
+.lightbox::backdrop{background:rgba(3,20,38,.88)}
 .lightbox img{max-height:80vh;width:auto;margin:auto}
 .lb-cap{padding:14px 18px;margin:0;font:600 1.05rem var(--f-cond)}
 .lb-close{position:absolute;right:10px;top:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--kapton);color:var(--steel);font-size:1.1rem;cursor:pointer}
 
 /* ---------- iparágak ---------- */
 .industries{position:relative;isolation:isolate;background:var(--steel);color:var(--mist);overflow:hidden}
-.industries::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(21,31,39,.88),rgba(21,31,39,.97)),var(--industry-img,none) center/cover no-repeat;filter:grayscale(.4)}
+.industries::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,41,74,.86),rgba(6,41,74,.96)),var(--industry-img,none) center/cover no-repeat;filter:grayscale(.4)}
 .industries .sec-head p{color:var(--mist2)}
 .industry-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media (max-width:960px){.industry-list{grid-template-columns:minmax(0,1fr)}}
-.industry{background:rgba(30,43,53,.8);border:1px solid var(--steel3);border-top:5px solid var(--kapton);padding:30px 28px;border-radius:3px}
+.industry{background:rgba(11,53,97,.82);border:1px solid var(--steel3);border-top:5px solid var(--kapton);padding:30px 28px;border-radius:3px}
 .industry h3{color:#fff;font-size:1.5rem}
 .industry ul{margin:0;padding-left:1.1em}
 .industry li{margin-bottom:8px}
@@ -259,7 +236,7 @@ input[type=file]{padding:10px}
 /* ---------- folyamat ---------- */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s;border-top:2px solid var(--steel)}
 .steps li{counter-increment:s;padding:22px 22px 0 0;position:relative}
-.steps li::before{content:counter(s);display:block;font:900 clamp(3rem,2rem + 3vw,4.6rem)/1 var(--f-display);color:var(--kapton);margin-bottom:10px}
+.steps li::before{content:counter(s);display:block;font:900 clamp(3rem,2rem + 3vw,4.6rem)/1 var(--f-display);color:var(--brand);margin-bottom:10px}
 .steps li::after{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--steel)}
 .steps h3{font-size:1.3rem}
 .steps p{font-size:1rem;color:var(--muted)}
@@ -273,7 +250,7 @@ input[type=file]{padding:10px}
 .rfq-steps{list-style:none;padding:0;margin:24px 0 0;display:flex;gap:8px;flex-wrap:wrap}
 .rfq-steps li{font:700 .98rem/1 var(--f-cond);padding:10px 14px;border:1px solid var(--line-strong);border-radius:999px;color:var(--muted)}
 .rfq-steps li.is-on{background:var(--steel);color:#fff;border-color:var(--steel)}
-.rfq-form{background:var(--bg);padding:clamp(20px,4vw,40px);border-radius:4px;border-top:5px solid var(--kapton)}
+.rfq-form{background:var(--bg);padding:clamp(20px,4vw,40px);border-radius:4px;border-top:5px solid var(--brand)}
 .rfq-form fieldset{border:0;margin:0;padding:0;display:grid;gap:18px;min-width:0}
 .rfq-form legend{font:900 clamp(1.7rem,1.3rem + 1.2vw,2.3rem)/1.05 var(--f-display);margin-bottom:8px;padding:0}
 .rfq-form label{display:grid;gap:6px;font:600 1rem/1.25 var(--f-cond)}
@@ -281,7 +258,7 @@ input[type=file]{padding:10px}
 .opts-label{margin:0;font:600 1rem/1.25 var(--f-cond)}
 .opt{display:inline-flex!important;align-items:center;gap:10px!important;min-height:44px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:3px;background:#fff;cursor:pointer;font:500 1rem/1.2 var(--f-body)!important}
 .opt input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--kapton-d);flex:none}
-.opt.is-checked,.opt:has(input:checked){border-color:var(--kapton-d);box-shadow:inset 0 0 0 1px var(--kapton-d);background:#FDF5E8}
+.opt.is-checked,.opt:has(input:checked){border-color:var(--kapton-d);box-shadow:inset 0 0 0 1px var(--kapton-d);background:#E9F3FC}
 .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
 .consent{display:flex!important;gap:12px!important;align-items:flex-start;font:400 1rem/1.4 var(--f-body)!important}
@@ -289,6 +266,15 @@ input[type=file]{padding:10px}
 .rfq-nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .rfq-nav .btn-ghost{color:var(--ink)}
 .rfq-msg{margin-top:14px;min-height:1.6em;font-weight:600}
+.slit-extra{border:1px solid var(--line-strong);border-radius:3px;background:#fff;padding:0 16px}
+.slit-extra summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font:700 1.08rem/1.25 var(--f-cond);color:var(--brand)}
+.slit-extra[open]{padding-bottom:16px}
+.slit-extra .fine{margin:0 0 14px}
+.rfq-fallback{margin-top:16px;padding:18px;border:1px solid var(--line-strong);border-left:5px solid var(--brand);background:#fff;border-radius:3px;display:grid;gap:12px}
+.rfq-fallback p{margin:0;font-weight:400}
+.rfq-fallback textarea{font-size:.95rem;min-height:180px;font-family:var(--f-body)}
+.rfq-fallback .row-btns{display:flex;flex-wrap:wrap;gap:10px}
+.rfq-fallback .btn-ghost{color:var(--ink)}
 
 /* ---------- GYIK ---------- */
 .faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px)}
@@ -333,7 +319,7 @@ input[type=file]{padding:10px}
 /* ---------- mobil ragadós sáv ---------- */
 .sticky-cta{display:none}
 @media (max-width:720px){
-  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(21,31,39,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--steel3);transform:translateY(110%);transition:transform .25s}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(6,41,74,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--steel3);transform:translateY(110%);transition:transform .25s}
   .sticky-cta.is-on{transform:none}
   .sticky-cta .btn{flex:1;min-height:50px;padding:12px 10px}
   .sticky-cta .btn-ghost{color:#fff}
@@ -349,14 +335,13 @@ input[type=file]{padding:10px}
   .log.is-intro .slit,.log.is-intro .blade{opacity:1}
 }
 @media print{
-  .site-head,.sticky-cta,.tape,.slitter,.map,.rfq,.foot-mark{display:none!important}
+  .site-head,.sticky-cta,.tape,.roll-art,.map,.rfq,.foot-mark{display:none!important}
   body{background:#fff;color:#000;padding:0}
   .hero,.dark,.industries,.site-foot{background:#fff!important;color:#000!important}
   .hero h1,.industry h3{color:#000}
   .section{padding-block:24px}
 }
 
-@media (max-width:400px){.slitter-top span:last-child{display:none}}
 
 </style>
 <title>Convena – öntapadó alkatrészek gyártása: szeletelés, laminálás, stancolás</title>
@@ -376,7 +361,7 @@ input[type=file]{padding:10px}
 <a class="skip" href="#tartalom">Ugrás a tartalomra</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="logo" href="#top" aria-label="Convena – vissza az oldal tetejére"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#E8A13A"/><circle cx="17" cy="17" r="11" fill="none" stroke="#151F27" stroke-width="1.2" opacity=".35"/><circle cx="17" cy="17" r="7.5" fill="none" stroke="#151F27" stroke-width="1.2" opacity=".35"/><circle cx="17" cy="17" r="5" fill="#151F27"/></svg><span>convena</span></a>
+    <a class="logo" href="#top" aria-label="Convena – vissza az oldal tetejére"><svg class="logo-svg" viewBox="0 0 440.55 98.8" fill="currentColor" aria-hidden="true"><path d="m101.78,78.16c-4.72,5.08-10.52,8.68-16.6,11.81-12.4,6.38-25.58,9.48-39.550,8.72-11.39-.62-22.050-3.69-31.070-10.95C1.57,77.26-2.98,61.99,1.93,45.76c3.82-12.61,11.78-22.33,22.16-30.06C38.67,4.84,55.15-.56,73.38.05c13.11.44,25.07,4.25,34.98,13.27.65.59,1.22,1.27,2.28,2.39-1.97.13-3.32.24-4.68.3-13.63.58-24.440,6.79-32.78,17.21-8.04,10.04-11.97,21.7-11.25,34.63.19,3.41,1.04,7.01,2.52,10.06,3.19,6.58,9.4,9.1,17.29,7.87,6.02-.94,11.49-3.32,16.76-6.24,1.01-.56,2.08-1.02,3.12-1.52,0,0,.15.14.15.14Z"/><path d="m75.7,39.61c3.71-5.64,8.17-10.54,14.12-13.86,6.9-3.85,13.06-4.87,22.57-3.930.34-.54.72-1.14,1.33-2.11,2.51,3.07,3.72,6.57,4.89,10.08,5.58,16.75-3.96,35.91-11.81,42.75-.11-.8-.21-1.51-.26-1.87-4.95,2.51-9.79,5.26-14.87,7.41-2.77,1.17-5.96,1.81-8.97,1.86-7.35.14-12.29-5.09-13.1-13.28-.95-9.7,1.4-18.66,6.12-27.08l-.02.02Z"/><path d="m372.8,72.56V23.2h6.15v58.56h-8.22c-9.44-16.27-18.9-32.57-28.36-48.88-.19.05-.38.1-.57.15v48.78h-6.050V23.13h7.71c9.55,16.51,19.12,33.05,28.69,49.59.21-.05.43-.1.64-.15Z"/><path d="m223.73,72.68V23.16h5.92v58.62h-8.07c-9.39-16.2-18.77-32.38-28.16-48.57l-.66.11v48.47h-6.25V23.15h7.81c9.54,16.49,19.12,33.06,28.69,49.62.24-.03.47-.06.71-.08Z"/><path d="m169.2,30.09c3.46,5.01,5.89,10.45,6.41,16.56.83,9.72.16,19.2-6.01,27.38-5.3,7.02-12.75,9.34-21.17,8.91-15.43-.79-22.75-11.37-24.25-25.32-.95-8.78-.03-17.3,4.91-24.97,4.28-6.65,10.49-9.99,18.26-10.67,8.57-.74,15.93,1.81,21.88,8.13h-.01Zm-38.95,20.75c0,7.84,1.45,13.79,5.15,19.12,6.52,9.41,20.82,10.03,28.1,1.17,7.81-9.49,8.2-26.67.83-36.48-8.06-10.73-24.5-9.24-30.56,2.73-2.38,4.7-3.55,9.65-3.51,13.46Z"/><path d="m440.55,81.8h-6.64c-2.11-5.16-4.21-10.28-6.32-15.42h-29.02c-2.06,5.07-4.15,10.19-6.28,15.42h-6.24c8.13-19.86,16.08-39.29,24.03-58.72h7.18c7.69,19.38,15.38,38.76,23.29,58.72Zm-15.21-21.44c-4.05-10.33-7.9-20.13-11.74-29.92-.25.04-.49.08-.74.12-3.87,9.81-7.74,19.62-11.76,29.8h24.24Z"/><path d="m294.56,23.15h28.86v5.29h-22.4v20.14h21.15v5.62h-21.2v22.17h23.41v5.430h-29.83V23.15Z"/><path d="m243.15,23.29c6.05,16.9,12.11,33.82,18.16,50.74.22.04.43.07.65.11,6.3-16.99,12.61-33.98,18.92-51h6.34c-7.5,19.75-14.88,39.16-22.3,58.7h-6.72c-7.2-19.34-14.43-38.73-21.82-58.56h6.76Z"/></svg></a>
     <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Menü megnyitása"><span></span></button>
     <nav class="nav" id="menu" data-menu aria-label="Fő navigáció"><a class="nav-link" href="#technologiak">Technológiák</a><a class="nav-link" href="#alapanyagok">Alapanyagok</a><a class="nav-link" href="#termekek">Termékek</a><a class="nav-link" href="#alkalmazasi-teruletek">Iparágak</a><a class="nav-link" href="#gyik">GYIK</a><a class="nav-link" href="#kapcsolat">Kapcsolat</a><a class="btn" href="#ajanlatkeres">Ajánlatkérés</a></nav>
   </div>
@@ -388,32 +373,26 @@ input[type=file]{padding:10px}
   <div class="wrap hero-in">
     <div class="hero-copy">
       <h1><span class="line">Anyag&shy;tekercsből</span><span class="line">beépítésre kész</span><span class="line">alkatrész.</span></h1>
-      <p class="lead">Szeletelés 1 mm-től 1400 mm-ig, laminálás és háromféle stancolás egy helyen. Hazai tulajdonú gyártóként rugalmasan szállítunk az elektronikai és a járműipar partnereinek.</p>
+      <p class="lead">Szeletelés, laminálás és háromféle stancolás egy helyen. Hazai tulajdonú gyártóként rugalmasan szállítunk az elektronikai és a járműipar partnereinek.</p>
       <div class="hero-cta"><a class="btn" href="#ajanlatkeres">Ajánlatot kérek</a><a class="btn btn-ghost" href="#technologiak">Technológiák</a></div>
     </div>
-    <div class="slitter" data-slitter>
-      <div class="slitter-top"><span>Próbálja ki: így szeleteljük a logot</span><span>1400 mm</span></div>
-      <svg viewBox="0 40 520 200" class="log is-intro" role="img" aria-label="1400 mm széles anyagtekercs, a beállított szélességű tekercsekre vágva">
+    <figure class="roll-art" aria-hidden="true">
+      <svg viewBox="0 40 520 200" class="log is-intro">
         <defs>
-          <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C06A"/><stop offset=".18" stop-color="#F0AE4E"/><stop offset=".6" stop-color="#E8A13A"/><stop offset="1" stop-color="#94600F"/></linearGradient>
+          <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD0FA"/><stop offset=".2" stop-color="#4FB2F4"/><stop offset=".62" stop-color="#1C93E3"/><stop offset="1" stop-color="#01559D"/></linearGradient>
           <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".08" stop-color="#000" stop-opacity="0"/><stop offset=".92" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
         </defs>
         <rect x="20" y="78" width="480" height="132" rx="6" fill="url(#lg)"/>
         <rect x="20" y="78" width="480" height="132" rx="6" fill="url(#sh)"/>
-        <rect x="20" y="84" width="480" height="6" fill="#fff" opacity=".18"/>
-        <ellipse cx="20" cy="144" rx="17" ry="66" fill="#C4841F"/>
-        <ellipse cx="20" cy="144" rx="12" ry="47" fill="none" stroke="#94600F" stroke-width="1" opacity=".6"/>
-        <ellipse cx="20" cy="144" rx="7" ry="25" fill="#151F27"/>
+        <rect x="20" y="84" width="480" height="6" fill="#fff" opacity=".22"/>
+        <ellipse cx="20" cy="144" rx="17" ry="66" fill="#1478C2"/>
+        <ellipse cx="20" cy="144" rx="12" ry="47" fill="none" stroke="#01559D" stroke-width="1" opacity=".7"/>
+        <ellipse cx="20" cy="144" rx="7" ry="25" fill="#06294A"/>
         <g data-blades></g>
         <g data-slits></g>
-        <g style="font:600 13px var(--f-cond)" fill="#A9B8C2"><text x="20" y="234">0</text><text x="500" y="234" text-anchor="end">1400 mm</text></g>
       </svg>
-      <div class="slit-ctrl">
-        <label for="slitw">Tekercsszélesség: <output data-w for="slitw">50</output> mm</label>
-        <input id="slitw" type="range" min="5" max="400" step="5" value="50" aria-describedby="slitn">
-        <p class="slit-n" id="slitn" aria-live="polite"><span data-n>28</span> tekercs egy logból</p>
-      </div>
-    </div>
+      <figcaption>Szeletelés · Laminálás · Stancolás</figcaption>
+    </figure>
   </div>
   <div class="wrap">
     <dl class="hero-facts">
@@ -422,7 +401,7 @@ input[type=file]{padding:10px}
       <div><dt>3 stanc</dt><dd>síkágyas, rotációs, tégelyprés</dd></div>
     </dl>
   </div>
-  <div class="tape"><div class="tape-track"><ul><li>Szeletelés 1–1400 mm</li><li>Laminálás</li><li>Síkágyas stancolás</li><li>Rotációs stancolás</li><li>Stancolás tégelypréssel</li><li>±0,15 mm méretpontosság</li><li>Hazai tulajdonú gyártó</li><li>Szigetszentmiklós</li></ul><ul aria-hidden="true"><li>Szeletelés 1–1400 mm</li><li>Laminálás</li><li>Síkágyas stancolás</li><li>Rotációs stancolás</li><li>Stancolás tégelypréssel</li><li>±0,15 mm méretpontosság</li><li>Hazai tulajdonú gyártó</li><li>Szigetszentmiklós</li></ul></div></div>
+  <div class="tape"><div class="tape-track"><ul><li>Szeletelés</li><li>Laminálás</li><li>Síkágyas stancolás</li><li>Rotációs stancolás</li><li>Stancolás tégelypréssel</li><li>±0,15 mm méretpontosság</li><li>Hazai tulajdonú gyártó</li><li>Szigetszentmiklós</li></ul><ul aria-hidden="true"><li>Szeletelés</li><li>Laminálás</li><li>Síkágyas stancolás</li><li>Rotációs stancolás</li><li>Stancolás tégelypréssel</li><li>±0,15 mm méretpontosság</li><li>Hazai tulajdonú gyártó</li><li>Szigetszentmiklós</li></ul></div></div>
 </section>
 
 <section id="bemutatkozas" class="section about">
@@ -475,30 +454,6 @@ input[type=file]{padding:10px}
       </table></div>
     </div>
 
-    <div class="calc" id="szeleteles-kalkulator">
-      <div class="calc-intro">
-        <h3>Szeleteléskalkulátor</h3>
-        <p>Adja meg a kívánt tekercsszélességet és az anyagtekercs (log) szélességét: megmutatjuk, hány tekercs vágható egy logból, és mennyi a széléhulladék.</p>
-      </div>
-      <form class="calc-form" data-calc novalidate>
-        <label>Tekercsszélesség (mm)
-          <input type="number" name="w" min="1" max="1400" step="0.5" value="25" inputmode="decimal">
-        </label>
-        <label>Anyagtekercs szélessége (mm)
-          <input type="number" name="log" min="10" max="1400" step="1" value="1000" inputmode="numeric">
-        </label>
-        <label>Szélvágás oldalanként (mm)
-          <input type="number" name="trim" min="0" max="50" step="0.5" value="5" inputmode="decimal">
-        </label>
-        <output class="calc-out" aria-live="polite">
-          <span class="calc-n" data-out="n">39</span>
-          <span data-out="text">tekercs logonként</span>
-          <span class="calc-waste" data-out="waste"></span>
-        </output>
-        <div class="calc-bar" data-out="bar" aria-hidden="true"></div>
-      </form>
-      <p class="fine">Tájékoztató számítás. A tényleges kihozatal az anyagtól és a tűrésigénytől függ.</p>
-    </div>
   </div>
 </section>
 <section id="alapanyagok" class="section materials">
@@ -546,10 +501,10 @@ input[type=file]{padding:10px}
   <div class="wrap rfq-grid">
     <header class="sec-head">
       <h2>Ajánlatkérés</h2>
-      <p>Három rövid lépés. A rajzot vagy fotót is csatolhatja – munkaidőben egy munkanapon belül jelentkezünk.</p>
+      <p>Három rövid lépés. Rajzot vagy fotót is csatolhat – hamarosan jelentkezünk.</p>
       <ol class="rfq-steps" aria-hidden="true"><li class="is-on">Feladat</li><li>Paraméterek</li><li>Elérhetőség</li></ol>
     </header>
-    <form class="rfq-form" data-rfq action="/api/ajanlatkeres" method="post" enctype="multipart/form-data">
+    <form class="rfq-form" data-rfq method="post" enctype="multipart/form-data" novalidate>
       <fieldset data-step="1">
         <legend>Mit kell megoldania az alkatrésznek?</legend>
         <div class="opts"><label class="opt"><input type="checkbox" name="feladat" value="Tömítés"><span>Tömítés</span></label><label class="opt"><input type="checkbox" name="feladat" value="Szigetelés"><span>Szigetelés</span></label><label class="opt"><input type="checkbox" name="feladat" value="Árnyékolás (EMI/RFI)"><span>Árnyékolás (EMI/RFI)</span></label><label class="opt"><input type="checkbox" name="feladat" value="Maszkolás"><span>Maszkolás</span></label><label class="opt"><input type="checkbox" name="feladat" value="Rögzítés"><span>Rögzítés</span></label><label class="opt"><input type="checkbox" name="feladat" value="Felületvédelem"><span>Felületvédelem</span></label><label class="opt"><input type="checkbox" name="feladat" value="Hővédelem, hőelvezetés"><span>Hővédelem, hőelvezetés</span></label><label class="opt"><input type="checkbox" name="feladat" value="Zaj- és rezgéscsillapítás"><span>Zaj- és rezgéscsillapítás</span></label></div>
@@ -568,6 +523,23 @@ input[type=file]{padding:10px}
         </div>
         <p class="opts-label">Ismert technológia (opcionális)</p>
         <div class="opts"><label class="opt"><input type="checkbox" name="technologia" value="Szeletelés"><span>Szeletelés</span></label><label class="opt"><input type="checkbox" name="technologia" value="Laminálás"><span>Laminálás</span></label><label class="opt"><input type="checkbox" name="technologia" value="Síkágyas stancolás"><span>Síkágyas stancolás</span></label><label class="opt"><input type="checkbox" name="technologia" value="Rotációs stancolás"><span>Rotációs stancolás</span></label><label class="opt"><input type="checkbox" name="technologia" value="Stancolás tégelypréssel"><span>Stancolás tégelypréssel</span></label></div>
+        <details class="slit-extra">
+          <summary>Szeleteléshez: alapanyag-adatok (opcionális)</summary>
+          <p class="fine">Ha tekercset kell szeletelnünk, ezek alapján gyorsabban és pontosabban tudunk ajánlatot adni.</p>
+          <div class="row2">
+            <label>Alapanyag-tekercs szélessége (mm)<input type="number" name="alapanyag_szelesseg" min="1" max="2000" inputmode="numeric" placeholder="pl. 1000"></label>
+            <label>Kívánt szeletszélesség (mm)<input type="text" name="szelet_szelesseg" placeholder="pl. 12"></label>
+            <label>Mag (duda) belső átmérője
+              <select name="mag"><option value="">Válasszon…</option><option>3" (76 mm)</option><option>Egyéb</option><option>Nem tudom</option></select></label>
+            <label>Tekercs külső átmérője (mm)<input type="number" name="kulso_atmero" min="1" max="1000" inputmode="numeric" placeholder="legfeljebb 330 mm"></label>
+            <label>Van saját linere (védőfóliája)?
+              <select name="liner"><option value="">Válasszon…</option><option>Igen</option><option>Nem</option><option>Nem tudom</option></select></label>
+            <label>Érintkezhet folyadékkal a vágás során?
+              <select name="folyadek"><option value="">Válasszon…</option><option>Igen</option><option>Nem</option><option>Nem tudom</option></select></label>
+            <label>Van gyári szárazfüle (széllevágandó része)?
+              <select name="szarazful"><option value="">Válasszon…</option><option>Igen</option><option>Nem</option><option>Nem tudom</option></select></label>
+          </div>
+        </details>
         <label class="file">Rajz vagy fotó (DXF, DWG, PDF, STEP, JPG – max. 8 MB)
           <input type="file" name="rajz" accept=".dxf,.dwg,.pdf,.step,.stp,.jpg,.jpeg,.png">
         </label>
@@ -590,7 +562,7 @@ input[type=file]{padding:10px}
         <button type="button" class="btn" data-next>Tovább</button>
         <button type="submit" class="btn" data-send hidden>Ajánlatkérés elküldése</button>
       </div>
-      <p class="rfq-msg" role="status" aria-live="polite"></p>
+      <div class="rfq-msg" role="status" aria-live="polite"></div>
     </form>
   </div>
 </section>
@@ -698,32 +670,6 @@ input[type=file]{padding:10px}
     map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 
-  /* Szeleteléskalkulátor */
-  const calc = $('[data-calc]');
-  if (calc) {
-    const fmt = n => n.toLocaleString('hu-HU', { maximumFractionDigits: 1 });
-    const run = () => {
-      const w = parseFloat(calc.w.value), log = parseFloat(calc.log.value), trim = parseFloat(calc.trim.value) || 0;
-      const out = k => $(`[data-out="${k}"]`, calc);
-      if (!(w >= 1 && w <= 1400 && log >= w && log <= 1400)) {
-        out('n').textContent = '–';
-        out('text').textContent = 'A tekercsszélesség 1 és 1400 mm között, a lognál keskenyebb legyen.';
-        out('waste').textContent = ''; out('bar').innerHTML = ''; return;
-      }
-      const usable = Math.max(0, log - 2 * trim);
-      const n = Math.floor(usable / w);
-      const waste = log - n * w;
-      out('n').textContent = n;
-      out('text').textContent = n === 1 ? 'tekercs logonként' : 'tekercs logonként';
-      out('waste').textContent = `Széléhulladék: ${fmt(waste)} mm (${fmt(waste / log * 100)} %) · tűrés: ±0,15 mm`;
-      const bar = out('bar'); const shown = Math.min(n, 120);
-      bar.innerHTML = `<i style="flex:${trim}" class="t"></i>` +
-        Array.from({ length: shown }, () => `<i style="flex:${w}"></i>`).join('') +
-        `<i style="flex:${Math.max(0, waste - trim)}" class="t"></i>`;
-    };
-    calc.addEventListener('input', run); run();
-  }
-
   /* Anyagválasztó */
   const chips = $$('.chip[data-task]');
   if (chips.length) {
@@ -796,18 +742,56 @@ input[type=file]{padding:10px}
       show(i + 1);
     });
     prev.addEventListener('click', () => show(i - 1));
+    /* ---- Beküldés ----
+       WEB3FORMS_KEY: a Convena által regisztrált Web3Forms "Access Key" (web3forms.com, ingyenes).
+       Amíg üres, az űrlap e-mail-tervezetet készít (levelezőprogram + másolható szöveg). */
+    const WEB3FORMS_KEY = '';
+    const TO_EMAIL = 'convena@convena.hu';
+    const LABELS = { feladat: 'Feladat', iparag: 'Iparág', leiras: 'Leírás', mennyiseg: 'Éves mennyiség (db)', meret: 'Méret (mm)',
+      technologia: 'Ismert technológia', alapanyag_szelesseg: 'Alapanyag-tekercs szélessége (mm)', szelet_szelesseg: 'Kívánt szeletszélesség (mm)',
+      mag: 'Mag belső átmérője', kulso_atmero: 'Külső átmérő (mm)', liner: 'Saját liner', folyadek: 'Érintkezhet folyadékkal',
+      szarazful: 'Gyári szárazfül', nev: 'Név', ceg: 'Cég', email: 'E-mail', telefon: 'Telefon' };
+    const summary = () => {
+      const fd = new FormData(form), lines = [];
+      for (const k of Object.keys(LABELS)) { const v = fd.getAll(k).filter(Boolean).join(', '); if (v) lines.push(`${LABELS[k]}: ${v}`); }
+      const f = form.rajz?.files?.[0]; if (f) lines.push(`Csatolandó rajz: ${f.name}`);
+      return lines.join('\n');
+    };
+    const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const fallback = (lead) => {
+      const subj = `Ajánlatkérés – ${form.ceg.value || form.nev.value}`;
+      const body = summary() + (form.rajz?.files?.[0] ? '\n\n(A rajzot kérjük, csatolja ehhez a levélhez.)' : '');
+      const href = `mailto:${TO_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+      msg.innerHTML = `<div class="rfq-fallback"><p>${lead} Az alábbi levelet küldje el a <strong>${TO_EMAIL}</strong> címre:</p>
+        <textarea readonly aria-label="Az ajánlatkérés szövege">${esc(`Tárgy: ${subj}\n\n${body}`)}</textarea>
+        <div class="row-btns"><a class="btn" href="${href}">Megnyitás levelezőprogramban</a><button type="button" class="btn btn-ghost" data-copy>Szöveg másolása</button></div></div>`;
+      const ta = $('textarea', msg);
+      $('[data-copy]', msg).addEventListener('click', async ev => {
+        try { await navigator.clipboard.writeText(ta.value); ev.target.textContent = 'Kimásolva'; }
+        catch { ta.focus(); ta.select(); ev.target.textContent = 'Jelölje ki és másolja (Ctrl+C)'; }
+      });
+    };
     form.addEventListener('submit', async ev => {
       ev.preventDefault();
       if (!valid(steps[i])) return;
+      if (form.weboldal.value) return;            // spamcsapda
+      if (!WEB3FORMS_KEY) { fallback('Az online küldés hamarosan elérhető.'); return; }
       send.disabled = true; msg.textContent = 'Küldés…';
       try {
-        const r = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+        const fd = new FormData();
+        fd.append('access_key', WEB3FORMS_KEY);
+        fd.append('subject', `Ajánlatkérés a weboldalról – ${form.ceg.value}`);
+        fd.append('from_name', 'convena.hu ajánlatkérő');
+        fd.append('replyto', form.email.value);
+        fd.append('Ajánlatkérés', summary());
+        const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
         const j = await r.json().catch(() => ({}));
-        if (!r.ok || !j.ok) throw new Error(j.error || 'Hiba');
+        if (!r.ok || !j.success) throw new Error(j.message || 'Hiba');
+        const hadFile = !!form.rajz?.files?.[0];
         form.reset(); $$('.opt.is-checked', form).forEach(o => o.classList.remove('is-checked')); show(0, false);
-        msg.textContent = 'Ajánlatkérés elküldve. Visszaigazolást küldtünk a megadott e-mail-címre.';
+        msg.textContent = 'Köszönjük, ajánlatkérését megkaptuk. Hamarosan jelentkezünk.' + (hadFile ? ` A rajzot kérjük, küldje el a ${TO_EMAIL} címre.` : '');
       } catch (err) {
-        msg.innerHTML = 'Az elküldés nem sikerült. Írjon nekünk közvetlenül: <a href="mailto:convena@convena.hu">convena@convena.hu</a>';
+        fallback('Az online küldés most nem sikerült.');
       } finally { send.disabled = false; }
     });
     show(0, false);
@@ -820,20 +804,13 @@ input[type=file]{padding:10px}
 
 </script>
 <script>
-(() => { const s = document.querySelector('[data-slitter]'); if (!s) return;
-  const r = s.querySelector('input'), svg = s.querySelector('svg'),
-        g = s.querySelector('[data-slits]'), b = s.querySelector('[data-blades]');
-  const run = () => {
-    const w = +r.value, n = Math.floor(1400 / w), px = 480 / 1400 * w;
-    s.querySelector('[data-w]').textContent = w; s.querySelector('[data-n]').textContent = n;
-    r.style.setProperty('--fill', ((w - r.min) / (r.max - r.min) * 100) + '%');
-    let sl = '', bl = '', k = 0;
-    for (let i = 1; i <= n; i++) { const x = 20 + i * px; if (x > 497) break;
-      sl += `<line class="slit" style="--k:${k}" x1="${x.toFixed(1)}" y1="78" x2="${x.toFixed(1)}" y2="210"/>`;
-      if (n <= 70) bl += `<path class="blade" style="--k:${k}" d="M${(x-4).toFixed(1)} 56h8l-4 18z"/>`; k++; }
-    g.innerHTML = sl; b.innerHTML = bl; };
-  r.addEventListener('input', () => { svg.classList.remove('is-intro'); run(); });
-  run(); setTimeout(() => svg.classList.remove('is-intro'), 4000); })();
+/* Díszítő tekercs: egyszeri késanimáció, nem számol semmit */
+(() => { const svg = document.querySelector('.roll-art svg'); if (!svg) return;
+  const g = svg.querySelector('[data-slits]'), b = svg.querySelector('[data-blades]'); let sl = '', bl = '';
+  for (let k = 0; k < 15; k++) { const x = 20 + (k + 1) * 30;
+    sl += `<line class="slit" style="--k:${k}" x1="${x}" y1="78" x2="${x}" y2="210"/>`;
+    bl += `<path class="blade" style="--k:${k}" d="M${x - 4} 56h8l-4 18z"/>`; }
+  g.innerHTML = sl; b.innerHTML = bl; })();
 </script>
 <!-- Cloudflare Web Analytics (sütimentes): tokent a Pages > Metrics menüben kapja -->
 <!-- <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"CF_TOKEN"}'></script> -->

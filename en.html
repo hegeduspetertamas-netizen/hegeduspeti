@@ -342,6 +342,22 @@ input[type=file]{padding:10px}
 @media (orientation:landscape) and (max-height:500px){:root{--head-h:60px}.hero h1{font-size:clamp(2.2rem,13vh,3.6rem)}.hero{padding-top:28px}}
 
 /* ---------- mozgáscsökkentés és nyomtatás ---------- */
+
+/* ---------- jogi tájékoztatók (dialógus, külön fájl nélkül) ---------- */
+.legal{border:0;padding:0;width:min(760px,94vw);max-height:88vh;background:var(--sheet);color:var(--ink);border-radius:4px;box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+.legal::backdrop{background:rgba(3,20,38,.8)}
+.legal-in{padding:clamp(22px,4vw,44px);overflow:auto;max-height:88vh}
+.legal h2{font-size:clamp(1.9rem,1.5rem + 1.6vw,2.8rem);margin-bottom:.4em;padding-right:52px}
+.legal h3{font-size:1.2rem;margin:1.4em 0 .4em}
+.legal p,.legal li{font-size:1rem;color:var(--ink)}
+.legal ul{padding-left:1.2em;margin:0 0 1em}
+.legal dl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 16px;margin:0}
+.legal dt{font-weight:600}.legal dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:520px){.legal dl{grid-template-columns:minmax(0,1fr)}.legal dd{margin-bottom:8px}}
+.legal .lb-close{position:sticky;float:right;top:0;margin:-8px -8px 0 0}
+.legal .fine{margin-top:1.6em}
+.consent a{color:var(--brand)}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -389,7 +405,7 @@ input[type=file]{padding:10px}
   <div class="wrap hero-in">
     <div class="hero-copy">
       <h1><span class="line">From roll stock</span><span class="line">to ready-to-fit</span><span class="line">components.</span></h1>
-      <p class="lead">Slitting, laminating and three die-cutting methods under one roof. As a Hungarian-owned manufacturer, we deliver flexibly to partners in the electronics and automotive industries.</p>
+      <p class="lead">We manufacture bespoke self-adhesive industrial components by slitting, laminating and three die-cutting methods. As a Hungarian-owned manufacturer, we deliver flexibly to partners in the electronics and automotive industries.</p>
       <div class="hero-cta"><a class="btn" href="#ajanlatkeres">Request a quote</a><a class="btn btn-ghost" href="#technologiak">Technologies</a></div>
     </div>
     <figure class="roll-art" aria-hidden="true">
@@ -569,7 +585,7 @@ input[type=file]{padding:10px}
           <label>Phone<input type="tel" name="telefon" autocomplete="tel"></label>
         </div>
         <label class="consent"><input type="checkbox" name="adatkezeles" required>
-          <span>I agree that my data may be processed to prepare a quote.</span></label>
+          <span>I agree that my data may be processed to prepare a quote, as described in the <a href="#adatvedelem" data-legal="adatvedelem">privacy policy</a>.</span></label>
         <input type="text" name="weboldal" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
         
       </fieldset>
@@ -626,11 +642,51 @@ input[type=file]{padding:10px}
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div><strong>Convena Technologies Kft.</strong><br>Gyári út 76, 2310 Szigetszentmiklós, Hungary<br><a href="tel:+36703810221">+36 70 381 0221</a><br><a href="mailto:convena@convena.hu">convena@convena.hu</a></div>
-    <nav aria-label="Footer"><a class="" href="#technologiak">Technologies</a><a class="" href="#alapanyagok">Materials</a><a class="" href="#termekek">Products</a><a class="" href="#alkalmazasi-teruletek">Industries</a><a class="" href="#gyik">FAQ</a><a class="" href="#kapcsolat">Contact</a><a href="./" hreflang="hu" lang="hu">Magyar</a><a href="https://convena.hu/adatvedelem/">Privacy policy</a><a href="https://convena.hu/impresszum/">Legal notice</a></nav>
+    <nav aria-label="Footer"><a class="" href="#technologiak">Technologies</a><a class="" href="#alapanyagok">Materials</a><a class="" href="#termekek">Products</a><a class="" href="#alkalmazasi-teruletek">Industries</a><a class="" href="#gyik">FAQ</a><a class="" href="#kapcsolat">Contact</a><a href="./" hreflang="hu" lang="hu">Magyar</a><a href="#adatvedelem" data-legal="adatvedelem">Privacy policy</a><a href="#impresszum" data-legal="impresszum">Legal notice</a></nav>
     <div>© <span data-year></span> Convena</div>
   </div>
   <div class="wrap"><div class="foot-mark" aria-hidden="true" data-mark="convena"></div></div>
 </footer>
+<dialog class="legal" id="adatvedelem" aria-labelledby="adatvedelem-cim">
+  <div class="legal-in">
+    <form method="dialog"><button class="lb-close" aria-label="Close">✕</button></form>
+    <h2 id="adatvedelem-cim">Privacy policy</h2>
+    <p>This notice explains what personal data we process on this website, what we use it for, and what rights you have.</p>
+    <h3>Data controller</h3>
+    <dl><dt>Name</dt><dd>Convena Technologies Kft.</dd><dt>Address</dt><dd>Gyári út 76, 2310 Szigetszentmiklós, Hungary</dd>
+      <dt>Email</dt><dd><a href="mailto:convena@convena.hu">convena@convena.hu</a></dd><dt>Phone</dt><dd>+36 70 381 0221</dd></dl>
+    <h3>What data we process</h3>
+    <p>The data you enter in the quote request form: your name, company, email address, phone number, and the description, technical details and drawing of the part you request.</p>
+    <h3>Purpose and legal basis</h3>
+    <p>We use the data to prepare a quote and to contact you about it. The legal basis is your consent, given when you submit the form, and taking steps prior to entering into a contract (GDPR Article 6(1)(a) and (b)).</p>
+    <h3>How long we keep it</h3>
+    <p>For as long as needed to prepare the quote and for any resulting business relationship, or until you withdraw your consent.</p>
+    <h3>Who has access</h3>
+    <p>The data is handled by Convena staff. We do not pass it on to third parties or sell it. Form submissions reach us by email.</p>
+    <h3>Cookies and external services</h3>
+    <ul>
+      <li>The site uses no tracking or advertising cookies.</li>
+      <li>Your light/dark display choice is stored in your browser’s own storage and is not sent to us.</li>
+      <li>Google Maps loads only after you press “Load map”. Google’s own privacy terms then apply.</li>
+    </ul>
+    <h3>Your rights</h3>
+    <p>You may request access to, correction, deletion or restriction of your data, object to its processing, and withdraw your consent at any time. Send your request to <a href="mailto:convena@convena.hu">convena@convena.hu</a>.</p>
+    <p>You may lodge a complaint with the Hungarian National Authority for Data Protection and Freedom of Information (NAIH, <a href="https://naih.hu" target="_blank" rel="noopener">naih.hu</a>) or go to court.</p>
+    <p class="fine">Effective: December 2026</p>
+  </div>
+</dialog>
+<dialog class="legal" id="impresszum" aria-labelledby="impresszum-cim">
+  <div class="legal-in">
+    <form method="dialog"><button class="lb-close" aria-label="Close">✕</button></form>
+    <h2 id="impresszum-cim">Legal notice</h2>
+    <dl>
+      <dt>Operator</dt><dd>Convena Technologies Kft.</dd>
+      <dt>Site</dt><dd>Gyári út 76, 2310 Szigetszentmiklós, Hungary</dd>
+      <dt>Email</dt><dd><a href="mailto:convena@convena.hu">convena@convena.hu</a></dd>
+      <dt>Phone</dt><dd>+36 70 381 0221</dd>
+    </dl>
+  </div>
+</dialog>
 <div class="sticky-cta"><a class="btn" href="#ajanlatkeres">Request a quote</a><a class="btn btn-ghost" href="tel:+36703810221">Call</a></div>
 <script>
 /* Convena – közös interakciók (függőség nélkül). */
@@ -824,6 +880,12 @@ input[type=file]{padding:10px}
   });
   sys.addEventListener?.('change', syncBtn);
   syncBtn();
+
+  /* Jogi tájékoztatók: dialógusban nyílnak (lábléc, űrlap), #adatvedelem / #impresszum hivatkozással is */
+  const openLegal = id => { const d = document.getElementById(id); if (d && d.showModal && !d.open) d.showModal(); };
+  $$('[data-legal]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); openLegal(a.dataset.legal); }));
+  $$('dialog.legal').forEach(d => d.addEventListener('click', ev => { if (ev.target === d) d.close(); }));
+  if (['#adatvedelem', '#impresszum'].includes(location.hash)) openLegal(location.hash.slice(1));
 
   /* Év a láblécben */
   $$('[data-year]').forEach(n => n.textContent = new Date().getFullYear());
